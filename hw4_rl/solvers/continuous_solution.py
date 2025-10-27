@@ -1164,11 +1164,4 @@ if __name__ == "__main__":
                 print(f"  Improve: {improvement:+7.2f} ({percent:+.1f}%)")
                 print()
     
-    print(f"{'='*70}")
-    print("KEY INSIGHTS:")
-    print(f"{'='*70}")
-    print("✅ NN Mode:     Faster (~30% less time), coarser results")
-    print("✅ Linear Mode: Slower, but ~10-20 reward points better")
-    print("✅ Higher bins help both, but especially NN")
-    print("✅ For homework: Use Linear for best quality!")
-    print(f"{'='*70}")
+  
